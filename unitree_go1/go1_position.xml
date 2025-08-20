@@ -7,7 +7,7 @@
     <default class="go1">
       <!-- <geom friction="0.6" margin="0.001" condim="1"/> -->
       <joint axis="0 1 0" damping="1.0" armature="0.01" frictionloss="0.1"/>
-      <position kp="20" kv="1" forcerange="-23.7 23.7"/>
+      <position kp="20" forcerange="-23.7 23.7"/>
       <default class="abduction">
         <joint axis="1 0 0" range="-0.863 0.863"/>
         <position ctrlrange="-0.863 0.863"/>
